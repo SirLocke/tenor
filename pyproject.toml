@@ -44,9 +44,9 @@ dependencies = [
     "pillow==11.3.0",
     "librosa==1.0.1",
     "geopy==2.5.0",
-    "PyYAML==6.0.3",
+    "PyYAML==6.0.4",
     "requests>=2.31.0",
-    "watchdog==7.1.0",
+    "watchdog==7.1.1",
 ]
 [project.optional-dependencies]
 dev = [
